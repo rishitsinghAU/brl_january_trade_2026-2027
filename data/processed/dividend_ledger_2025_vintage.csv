@@ -1,0 +1,15 @@
+issuer,controller,approved,type,amount_brl_bn,record_date,payment_dates,status_at_1_dec_2026,in_window_18dec_27jan,source
+Itau Unibanco,domestic (Itausa / Moreira Salles),2025-11-27,dividend,20.0,2025-12-09,2025-12-19,paid,no,InfoMoney 28 Nov 2025; Itau IR
+Itau Unibanco,domestic,2025-11-27,JCP,3.4,2025-12-09,by 2026-04-30,paid,no,InfoMoney 28 Nov 2025
+Itausa,domestic,2025-12-01,dividend,8.5,2025-12-09,2025-12-19,paid,no,Visno Invest 1 Dec 2025
+Ambev,foreign parent (AB InBev),2025-12-09,dividend,7.2,2025-12-18,2025-12-30,paid,no,Money Times 9 Dec 2025
+Ambev,foreign parent (AB InBev),2025-12-09,JCP,4.2,2025-12-18,first instalment 2026-04-06; further payment date 2026-10-06 approved,paid (first); second dated Oct 2026,no,Finance News Feb 2026; Ambev 2Q26 6-K
+Rede D'Or,domestic,2025-12,dividend,7.7,2025-12,2025-12-30,paid,no,Investidor10 13 Dec 2025
+Vale,dispersed (domestic and foreign holders),2025-11-27,dividend + JCP,15.3,2025-12-11,2026-01-07 and 2026-03-04,paid (payables R$0.11bn at 30 Jun 2026),no,Status Invest; Vale 2Q26 6-K
+Santander Brasil,foreign parent (Banco Santander SA),2025-12-22,JCP,0.62,2026-01-02,2026-02-05,paid,no,Investidor10 22 Dec 2025
+Bradesco,domestic,2025-12-18,JCP,3.9,2025-12-29,by 2026-07-31,paid,no,Money Times 18 Dec 2025
+BTG Pactual,domestic partners,2025-12-15,JCP,n/a,2025-12-18,2026-02-13,paid,no,Visno Invest 15 Dec 2025
+Suzano,domestic,2025-12,dividend,1.38,2025-12-18,2026-02-04,paid,no,Investidor10 13 Dec 2025
+Klabin,domestic,2025-12,dividend,1.11,2025-12-15,4 instalments to 2026-11-12,paid,no,Investidor10 13 Dec 2025
+Telefonica Brasil (Vivo),foreign parent (Telefonica SA),2025-12,dividend,0.42,n/a,12 instalments Mar 2026 to Dec 2028,partly unpaid (about R$0.035bn per instalment),small,InfoMoney Dec 2025
+WEG,domestic families,2025-12,dividend,5.2,2025-12-19,2026-08-12; 2027-08-11; 2028-08-16 (R$1.73bn each),two instalments unpaid,no,Exame Dec 2025; Investidor10 agenda

@@ -1,0 +1,27 @@
+Jan-27: forward 5.6140, ATM vol 15.42%, 1-sd move 4.45%, 25d risk reversal +2.29% (dollar calls dearer)
+   market-implied P(USD/BRL < 5.25) = 5.4%
+   market-implied P(USD/BRL < 5.4) = 19.0%
+   market-implied P(USD/BRL < 5.8) = 80.0%
+   market-implied P(USD/BRL < 5.95) = 90.3%
+Feb-27: forward 5.6384, ATM vol 15.44%, 1-sd move 6.15%, 25d risk reversal +2.32% (dollar calls dearer)
+   market-implied P(USD/BRL < 5.25) = 11.3%
+   market-implied P(USD/BRL < 5.4) = 24.8%
+   market-implied P(USD/BRL < 5.8) = 72.9%
+   market-implied P(USD/BRL < 5.95) = 83.6%
+   USD put spread 5.45/5.20 costs 0.0453 (0.81% of spot), pays up to 0.25 (5.5x)
+   USD call spread 5.80/6.10 costs 0.0514 (0.92% of spot), pays up to 0.30 (5.8x)
+
+Open interest, US$m:
+type        dollar call  dollar put
+expiry                             
+1 Feb 2027        592.0       801.0
+1 Mar 2027        860.0       257.0
+4 Jan 2027      10950.0      1879.0
+4 Jan expiry: out-of-the-money dollar calls US$10,268m vs puts US$1,482m (6.9x)
+If dealers are short these options, dollars they hold as a hedge (US$m):
+         scenario  dealer_usd_hedge_m
+ 2 Dec, spot 5.59              1197.0
+18 Dec, spot 5.59               906.0
+18 Dec, spot 5.70              1678.0
+18 Dec, spot 5.85              3014.0
+18 Dec, spot 6.00              4691.0

@@ -1,0 +1,28 @@
+1) Losing years (window % change vs USD; EM index <= -1% counted as EM-wide):
+      Brazilian real  Mexican peso  South African rand  EM currencies (Fed index)             type
+2009           -3.42         -0.45               -0.01                      -0.05  Brazil-specific
+2013           -3.20         -3.37               -7.32                      -1.79          EM-wide
+2015           -3.43         -7.54               -7.91                      -3.13          EM-wide
+2019           -3.91         -0.01               -2.10                       0.12  Brazil-specific
+2020           -5.27         -1.18               -4.44                      -0.42  Brazil-specific
+
+2) Average monthly flow, US$bn, 2011-2025:
+     total  financial  trade (commercial)
+Oct   0.50      -1.00                1.50
+Nov  -0.79      -1.39                0.60
+Dec -10.62     -12.58                1.96
+Jan   2.99       2.35                0.63
+Feb   0.73      -1.70                2.43
+
+3) Does the window gain scale with carry? (n=23)
+   gap_pp        corr +0.36 (p=0.09), rank corr +0.26
+   carry_to_vol  corr +0.24 (p=0.26), rank corr +0.21
+   Wider-gap half: mean +2.79%, wins 83% | narrower half: mean +0.99%, wins 73%
+
+4) Carry over Fed funds per unit of 3-month realised vol, each 18 Dec 2006-2025, and now (peso and rand use the OECD 3-month rate; latest is October 2026):
+                    carry_pp    vol  ratio  carry_pp_now  vol_3m_now  ratio_now
+currency                                                                       
+Brazilian real          8.66  15.03   0.70          9.86       25.00       0.39
+Mexican peso            5.02  11.80   0.51          2.92       10.63       0.27
+South African rand      5.15  16.95   0.33          3.21        9.96       0.32
+   Real's ratio was highest of the three in 70% of years

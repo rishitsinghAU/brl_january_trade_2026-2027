@@ -1,0 +1,15 @@
+Window 18 Dec -> 27 Jan, entry years 2003-2025 (n=23)
+  real stronger in 18 of 23 years (78%); mean +1.93%, median +2.64%
+  t = 2.61, p = 0.016
+  since 2012: stronger in 71% of years, mean +1.84%
+  December leg (18 Dec-5 Jan) mean +0.95% (wins 74%); January leg (5-27 Jan) mean +0.98% (wins 61%)
+Placebo: 18 Dec ranks 1 of 24 start dates (mean +1.60%, wins 78%); next best 18 Mar (+1.43%)
+Peers 2006-2025 (mean % change vs USD, positive = stronger; share of years stronger):
+  Brazilian real               +1.70%   75%
+  Mexican peso                 +0.12%   40%
+  South African rand           -0.57%   40%
+  EM currencies (Fed index)    +0.44%   60%
+Instruments (historical outcome, % of notional):
+  forward_pct        mean +2.58%  wins 78%  worst -4.62%
+  forward_stop_pct   mean +2.58%  wins 78%  worst -3.52%
+  put spread         mean payoff 0.97% vs cost 0.81% = 1.20x; beats cost in 39% of years

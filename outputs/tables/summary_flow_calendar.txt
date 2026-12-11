@@ -1,0 +1,22 @@
+TEST 29  Flow calendar, 18 Dec 2026 - 27 Jan 2027 (US$bn; + = into Brazil)
+           normal_median  normal_q25  normal_q75  adj_central  this_year_central  this_year_bad  this_year_good
+21-24 Dec          -1.78       -4.10       -0.60         0.06              -1.72          -2.26           -1.13
+25-31 Dec          -3.17       -4.69       -1.75        -0.37              -3.54          -4.34           -2.47
+1-8 Jan            -0.73       -1.11       -0.03         0.07              -0.66          -4.88            1.17
+9-15 Jan            0.42       -0.31        2.00        -0.35               0.07          -1.88            1.92
+16-22 Jan           0.62       -0.11        1.90        -0.25               0.37          -1.28            1.82
+23-27 Jan           0.03       -0.69        0.93        -0.20              -0.17          -1.37            0.93
+Window             -3.53       -5.17       -0.76        -1.04              -4.57         -14.93            3.32
+
+Adjustments by item over the window (bad / central / good for the real):
+  Petrobras dividend, foreign holders on B3                      -0.68 / -0.34 / +0.00
+  Petrobras dividend, ADR holders                                -0.57 / -0.57 / -0.45
+  Foreign parents keep more 2026 profit in Brazil                +0.40 / +0.80 / +1.30
+  Unlisted dividend backlog paid out                             -3.00 / -1.00 / +0.00
+  Residents send more abroad than usual                          -3.50 / -1.20 / +1.50
+  Foreign bond buyers return, versus normal                      -2.00 / +0.50 / +3.00
+  Dealers' option hedges roll off at the 4 Jan expiry            -2.00 / +0.80 / +1.50
+  Itau and Bradesco monthly interest on capital, foreign holders -0.05 / -0.03 / +0.00
+
+Normal window by season: 2023-24 -3.1, 2024-25 -24.0, 2025-26 -13.0
+December weeks share of the normal window outflow: -4.07 of -3.53 (medians)

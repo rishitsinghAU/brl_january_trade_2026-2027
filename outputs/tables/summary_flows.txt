@@ -1,0 +1,20 @@
+Average monthly flow, US$bn, 2011-2025:
+     Dividends, interest & other income sent abroad  Foreign investment  Services  Brazilian residents' capital
+Oct                                           -3.15                6.74     -2.82                         -1.77
+Nov                                           -3.52                5.83     -2.49                         -1.20
+Dec                                           -8.73                1.54     -3.26                         -2.13
+Jan                                           -3.16                9.81     -2.35                         -1.94
+Feb                                           -2.50                5.09     -2.32                         -1.97
+
+Correlation with the window result (flows: negative = outflow):
+              signal  n  corr  p_value  rank_corr
+   dec_total_flow_bn 23 -0.04     0.86      -0.04
+ dec_1_to_12_flow_bn 18  0.17     0.50       0.13
+       dec_income_bn 15 -0.20     0.47      -0.07
+  dec_foreign_inv_bn 15  0.00     0.99       0.08
+nov_bank_position_bn 23  0.07     0.77      -0.14
+  jan_foreign_inv_bn 16  0.45     0.08       0.36
+
+Average cumulative flow from 1 Dec bottoms at -10.2bn on business day 23 (about New Year)
+
+2026 context: Oct foreign investment +17.5bn (avg Oct +6.7); Nov total to 27th -3.7bn; banks' FX position Oct -16.2bn

@@ -1,0 +1,7 @@
+signal,n,corr,p_value,rank_corr
+dec_total_flow_bn,23,-0.04,0.857,-0.041
+dec_1_to_12_flow_bn,18,0.169,0.502,0.129
+dec_income_bn,15,-0.203,0.468,-0.068
+dec_foreign_inv_bn,15,0.005,0.987,0.075
+nov_bank_position_bn,23,0.065,0.768,-0.142
+jan_foreign_inv_bn,16,0.446,0.083,0.356

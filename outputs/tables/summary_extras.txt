@@ -1,0 +1,8 @@
+Realized vol in the window: median 10.3%, mean 11.4%, above 15.4% in 4 of 23 years (2008, 2015, 2020, 2022)
+Dec 2024: PTAX 29 Nov 6.0535; December high 6.1991 on 27 Dec (dollar +2.4%); 31 Dec 6.1923 (+2.3%); window 18 Dec 2024-27 Jan 2025: real +4.0%
+New-minister windows (real % change, 18 Dec-27 Jan):
+ season                     new_minister  real_pct
+2002-03 Antonio Palocci (Lula, 1st term)     -3.46
+2014-15   Joaquim Levy (Dilma, 2nd term)      3.36
+2018-19         Paulo Guedes (Bolsonaro)      3.64
+2022-23 Fernando Haddad (Lula, 3rd term)      4.02

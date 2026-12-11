@@ -1,0 +1,53 @@
+TEST 16  Real's move before entry vs the window (Spearman; split at the median)
+  from 31 Aug: rho -0.48 (p 0.022) | bigger falls +3.80% (91% up, n=11) | rest +0.21% (67% up, n=12) | 2026 to 2026-12-07: -8.62%
+  from 30 Sep: rho -0.46 (p 0.026) | bigger falls +3.62% (91% up, n=11) | rest +0.38% (67% up, n=12) | 2026 to 2026-12-07: -8.64%
+  from 31 Oct: rho -0.36 (p 0.096) | bigger falls +3.16% (91% up, n=11) | rest +0.79% (67% up, n=12) | 2026 to 2026-12-07: -4.40%
+  from 30 Nov: rho -0.35 (p 0.105) | bigger falls +2.71% (82% up, n=11) | rest +1.21% (75% up, n=12) | 2026 to 2026-12-07: -2.12%
+  30 Sep, dropping [2008]: rho -0.54 (p 0.010)
+  30 Sep, dropping [2008, 2020]: rho -0.47 (p 0.033)
+  30 Sep, dropping [2008, 2015, 2020]: rho -0.43 (p 0.058)
+  Brazil-specific part (real minus EM index, 30 Sep-18 Dec, 2006-2025): rho -0.22 (p 0.356)
+  2026: real -8.64% to 2026-12-07, EM index -3.18% to 2026-12-04, Brazil-specific -5.46%
+  2026 rank: 3 of 24 (1 = largest fall)
+  Level check, USD/BRL vs its 1-year average: rho +0.07 (p 0.74)
+
+TEST 17  Presidential-election years
+  2006: +0.51%, 2010: +2.26%, 2014: +3.36%, 2018: +3.64%, 2022: +4.02% | mean +2.76%, 5 of 5 up
+  other years: mean +1.69%, 72% up | 2014 pre-move -8.12%
+
+TEST 18  December FOMC hikes
+  2004: +2.26%, 2005: +5.44%, 2015: -3.43%, 2016: +6.70%, 2017: +4.55%, 2018: +3.64%, 2022: +4.02% | mean +3.31%, 6 of 7 up
+  other years: mean +1.32%, 75% up
+
+TEST 19  Long real / short peso vs long real (2006-2025)
+  long real        mean +1.70%  sd 3.72  mean/sd 0.46  up 75%  worst -5.27%
+  real minus peso  mean +1.58%  sd 4.04  mean/sd 0.39  up 65%  worst -4.09%
+  correlation real vs peso in the window: 0.45
+
+TEST 20  Walk-forward: pick the best 40-day window from the prior 10 years only, trade it next year
+  all 2013-2025: picked-window mean -0.33%, 54% up
+  2013-2019: picks ['03-22', '03-23', '03-24', '05-23', '08-26']; 2 of 7 up; 18 Dec ranked 6-82 of 365
+  2020-2025: picks ['12-17', '12-19']; 5 of 6 up, mean +2.35%; 18 Dec ranked 2-3
+  worst rank of 18 Dec in any lookback: 82 of 365 (top 22%)
+  our window itself, 2020-2025: 5 of 6 up, mean +2.44%
+
+TEST 21  Entry volatility and the revised rules
+  63-day realised vol at entry vs window: rho +0.08 (p 0.73)
+  top-fifth vol years: 2008 (49.5% vol): +2.00%, 2011 (22.5% vol): +5.90%, 2015 (25.3% vol): -3.43%, 2020 (17.7% vol): -5.27%, 2022 (19.2% vol): +4.02% | mean +0.64%, 3 of 5 up
+  other years: mean +2.28%, 83% up
+  2026 63-day realised vol to 2026-12-07: 25.1% (top-fifth cut-off 17.6%)
+  December USD/BRL peak after the 18th: 35% of years; since 2018 50% ([2018, 2021, 2024, 2025]); trend rho +0.27 (p 0.20)
+
+  Rules backtest 2003-2025 (return on notional %, then book P&L % of capital)
+  A old: 18 Dec, 4% stop, 25% notional       notional: mean +2.60% up 78% worst -3.60% | book: mean +0.650% sd 0.873 mean/sd 0.74 worst -0.899% | stops 3
+  B 18 Dec, vol stop, risk-sized             notional: mean +2.53% up 78% worst -6.05% | book: mean +0.633% sd 0.861 mean/sd 0.73 worst -0.945% | stops 2
+  C split entry, 4% stop, 25% notional       notional: mean +1.91% up 78% worst -3.65% | book: mean +0.476% sd 0.848 mean/sd 0.56 worst -0.912% | stops 8
+  D new: split entry, vol stop, risk-sized   notional: mean +2.05% up 78% worst -4.52% | book: mean +0.489% sd 0.767 mean/sd 0.64 worst -0.878% | stops 4
+  vol stop across years: median 4.80%, range 1.90-19.09%
+  risk-sized notional across years: median 21.8%, range 6.2-53.6%
+  sensitivity, rule D with k=1.0: book mean +0.587% mean/sd 0.65 worst -0.954%
+  sensitivity, rule D with k=1.5: book mean +0.390% mean/sd 0.62 worst -0.826%
+  sensitivity, rule D with k=2.0: book mean +0.295% mean/sd 0.61 worst -0.644%
+
+  2026 parameters on 15.44% implied vol, 26 business days: window sd 4.96%, stop 5.95% (USD/BRL above entry), notional 17.8% of book
+  on 25.1% realised vol instead: window sd 8.05%, stop 9.66%

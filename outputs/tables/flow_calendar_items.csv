@@ -1,0 +1,19 @@
+item,week,bad,central,good,basis
+"Petrobras dividend, foreign holders on B3",21-24 Dec,-0.68,-0.34,0.0,"R$15.6bn paid 23 Dec; 24.87% held by foreigners on B3 = R$3.9bn. Paid in reais, so conversion is a choice; central: half converts. Extra versus last year, when Petrobras's 3Q dividend paid in Feb-Mar"
+"Petrobras dividend, ADR holders",25-31 Dec,-0.57,-0.57,-0.45,"20.80% held as ADRs = R$3.2bn, paid in dollars from 31 Dec, so the depositary must buy dollars"
+Foreign parents keep more 2026 profit in Brazil,21-24 Dec,0.2,0.4,0.65,Reinvested earnings Jan-Oct US$46.0bn vs 27.6bn avg (test 22). Assumes December parent remittances 10-30% below normal; about 45% of December's outflow falls after the 18th
+Foreign parents keep more 2026 profit in Brazil,25-31 Dec,0.2,0.4,0.65,As above
+Unlisted dividend backlog paid out,1-8 Jan,-1.0,-0.3,0.0,"End-2025 stock US$37.1bn, mostly foreign parents of unlisted firms (tests 22, 27). Central: paid evenly to 2028 (~US$1.5bn a month). Low: a tenth of the stock in the window, weighted to January when the real is strong"
+Unlisted dividend backlog paid out,9-15 Jan,-0.7,-0.25,0.0,As above
+Unlisted dividend backlog paid out,16-22 Jan,-0.7,-0.25,0.0,As above
+Unlisted dividend backlog paid out,23-27 Jan,-0.6,-0.2,0.0,As above
+Residents send more abroad than usual,25-31 Dec,-0.8,-0.2,0.5,2026 cash pace US$4.3bn a month vs ~1.8bn historical (test 28); October slowed to 2.6bn and BoP showed net repatriation. Central: half the 2026 excess. December is the one month residents usually repatriate
+Residents send more abroad than usual,1-8 Jan,-1.1,-0.4,0.4,January is residents' heaviest outflow month
+Residents send more abroad than usual,9-15 Jan,-0.8,-0.3,0.3,As above
+Residents send more abroad than usual,16-22 Jan,-0.5,-0.2,0.2,As above
+Residents send more abroad than usual,23-27 Jan,-0.3,-0.1,0.1,As above
+"Foreign bond buyers return, versus normal",9-15 Jan,-0.8,0.2,1.2,"January is the biggest month for foreign buying of local debt (+US$2.9bn avg, 13 of 15 years; Jan 2026 +6.9bn). Carry per unit of implied vol 0.64. Central slightly above normal; low if the fiscal amendment disappoints"
+"Foreign bond buyers return, versus normal",16-22 Jan,-0.7,0.2,1.0,As above
+"Foreign bond buyers return, versus normal",23-27 Jan,-0.5,0.1,0.8,As above
+Dealers' option hedges roll off at the 4 Jan expiry,1-8 Jan,-2.0,0.8,1.5,"If dealers sold the 4 Jan dollar calls, they hold about US$1.5bn of dollars at 5.67 (interpolated from options.py). Expiry below 5.85 releases them. Low: a rise toward 6.00 first forces extra buying"
+"Itau and Bradesco monthly interest on capital, foreign holders",1-8 Jan,-0.05,-0.03,0.0,"About R$0.2bn each, paid 4 Jan"
